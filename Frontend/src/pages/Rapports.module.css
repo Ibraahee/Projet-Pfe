@@ -1,0 +1,29 @@
+.kpiRow { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; margin-bottom: 24px; }
+.kpiCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
+.kpiLabel { font-size: 11px; color: var(--text3); text-transform: uppercase; margin-bottom: 8px; }
+.kpiValue { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; }
+
+.exportBtn { background: var(--surface2); border: 1px solid var(--border); color: var(--text2); padding: 7px 14px; border-radius: var(--radius-sm); font-size: 12px; cursor: pointer; transition: all 0.15s; }
+.exportBtn:hover { background: var(--surface3); color: var(--text); }
+
+.reportList { display: flex; flex-direction: column; gap: 2px; }
+.reportItem { display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-bottom: 1px solid rgba(30,58,95,0.3); }
+.reportItem:last-child { border-bottom: none; }
+.reportItem:hover { background: var(--surface2); }
+
+.reportIcon { font-size: 22px; flex-shrink: 0; }
+.reportInfo { flex: 1; }
+.reportTitle { font-size: 13px; font-weight: 500; }
+.reportMeta  { font-size: 11px; color: var(--text3); margin-top: 2px; }
+
+.statusBadge { background: rgba(16,185,129,0.15); color: var(--green); padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 500; white-space: nowrap; }
+
+.downloadBtn { background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.3); color: var(--accent); width: 32px; height: 32px; border-radius: 8px; cursor: pointer; font-size: 14px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+
+.table { width: 100%; border-collapse: collapse; }
+.table th { font-size: 11px; color: var(--text3); text-transform: uppercase; padding: 10px 18px; text-align: left; border-bottom: 1px solid var(--border); }
+.table td { padding: 13px 18px; font-size: 13px; border-bottom: 1px solid rgba(30,58,95,0.3); }
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background: var(--surface2); }
+
+@media (max-width: 900px) { .kpiRow { grid-template-columns: repeat(2,1fr); } }

@@ -1,0 +1,18 @@
+.alert {
+  background: var(--surface);
+  border-left: 3px solid;
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.text {
+  font-size: 11px;
+  color: var(--text2);
+  line-height: 1.55;
+}
